@@ -1,0 +1,17 @@
+//Write a program to find the sum of numbers until the user enters 0
+import java.util.Scanner;
+public class SumUntilZero {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        double total = 0.0;
+        System.out.println("Enter a number:");
+        double number = sc.nextDouble();
+        while (number != 0) {
+            total = total + number;
+            System.out.println("Enter a number:");
+            number = sc.nextDouble();
+        }
+        System.out.println("The total sum is " + total);
+        sc.close();
+    }
+}
